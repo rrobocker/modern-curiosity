@@ -2,4 +2,4 @@
 
 Professional portfolio of Rachel Robocker. Static website hosted with GitHub Pages.
 
-Soft launch: pages retain noindex until public indexing is approved.
+Public launch: pages permit indexing. Sitemap: https://rrobocker.github.io/modern-curiosity/sitemap.xml
